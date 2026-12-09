@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kitchen Kiosk Privacy | Aggo and Ebb</title><meta name="description" content="What Kitchen Kiosk does with your data, feature by feature."><link rel="stylesheet" href="/style.css"></head><body>
+<header><a class="brand" href="/">Aggo and Ebb</a><nav><a href="/">Home</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a></nav></header>
+<main>
+<h1>Kitchen Kiosk privacy details</h1>
+<p class="lead">Effective December 8, 2026. These details add to the <a href="/privacy/">Aggo and Ebb privacy policy</a> for the Kitchen Kiosk iPad app.</p>
+<h2>The short version</h2>
+<p>Aggo and Ebb receives nothing from Kitchen Kiosk. There are no accounts, analytics, ads or tracking. The app talks to your own Home Assistant and, only for features you use, directly to the public services listed below. The app never saves audio or pictures, and it sends nothing to us.</p>
+<h2>Your Home Assistant</h2>
+<ul>
+<li>The app connects to the Home Assistant address you give it. Your sign-in token is kept in the iPad's Keychain.</li>
+<li>It reads the devices and sensors you choose, and sends the actions you tap, such as a light, a lock or a timer.</li>
+<li>Voice requests go to the Assist pipeline you pick in your Home Assistant. If that pipeline uses a cloud speech or AI service, your Home Assistant sends the request there under that service's terms. Kitchen Kiosk itself never contacts any AI service.</li>
+<li>Optional status report: if you turn it on, the app sends its own status to your Home Assistant. That includes app version, uptime, battery, volume, brightness, connection drops, counts of voice wake-ups and self-check results. It holds no audio, pictures or request text.</li>
+</ul>
+<h2>Microphone</h2>
+<ul>
+<li>Used only while voice is turned on and Kitchen Kiosk is on screen.</li>
+<li>Wake word: either detected on the iPad, or streamed to your Home Assistant for detection, whichever you choose in Settings.</li>
+<li>After the wake word, or when you tap Ask, your request audio goes to your Home Assistant. Audio is never saved on the iPad.</li>
+</ul>
+<h2>Front camera</h2>
+<p>When presence detection is on, the front camera notices someone walking up so the screen can wake. This runs on the iPad with Apple's Vision framework. No picture or video is saved or sent anywhere.</p>
+<h2>Photos and Reminders</h2>
+<ul>
+<li>Photos: the app reads the album you choose to show it as a photo frame. It finds where faces are on the iPad to frame each photo. It doesn't recognise who anyone is, and nothing is uploaded.</li>
+<li>Reminders: the app reads and adds to the list you choose. That data stays in Apple Reminders.</li>
+</ul>
+<h2>Services the app contacts directly</h2>
+<p>Each one receives only what is listed here, plus your network address like any website you visit, and only while its feature is on.</p>
+<ul>
+<li><strong>Weather:</strong> Apple Weather, or the US National Weather Service (api.weather.gov). They receive your home's location from Home Assistant; the National Weather Service gets it rounded to about 1 km.</li>
+<li><strong>When to leave:</strong> Apple Maps receives your home location and the event's address to work out drive time.</li>
+<li><strong>News, scores and stocks:</strong> the news feeds you pick, ESPN for your team's scores, and Yahoo Finance for the ticker you pick.</li>
+<li><strong>Lyrics:</strong> LRCLIB receives the song's title, artist, album and length when you open lyrics.</li>
+<li><strong>Music and radio:</strong> Apple Music under Apple's terms, your own Music Assistant server, and the radio stream you choose.</li>
+<li><strong>Web pages:</strong> sites and news stories you open, such as a recipe site in the dock, work like a normal browser and follow that site's own policy.</li>
+</ul>
+<h2>The troubleshooting log</h2>
+<p>The app keeps a small log on the iPad (under 1 MB, oldest entries removed first). It holds app events, calendar event titles and leave times, and camera and device names. For voice it keeps only word counts, never what was said. The app never sends the log anywhere by itself.</p>
+<h2>Crash reports and beta feedback</h2>
+<p>If you share analytics with developers in your iPad's settings, Apple may send us anonymous crash reports. In a TestFlight beta, the screenshots and comments you send with Share Beta Feedback come to us through Apple, with your device model, iPadOS version and the email address you joined the beta with.</p>
+<h2>Deleting your data</h2>
+<p>Deleting the app removes its settings, sign-in token and log from the iPad. Apart from what it sends to your own Home Assistant and Apple Reminders, Kitchen Kiosk stores nothing anywhere else.</p>
+<h2>Questions</h2>
+<p>Email <a href="mailto:support@aggoandebb.com">support@aggoandebb.com</a>.</p>
+</main>
+<footer>&copy; 2026 Aggo and Ebb LLC, Virginia, USA. Contact: <a href="mailto:support@aggoandebb.com">support@aggoandebb.com</a>.<br>Home Assistant is a trademark of the Open Home Foundation. Aggo and Ebb is not affiliated with or endorsed by it.</footer></body></html>
